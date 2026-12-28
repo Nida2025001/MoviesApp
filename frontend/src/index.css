@@ -4,7 +4,7 @@
 
 body {
   background: #0f0f10;
-  color: #fff;
+  color: #d80000;
 }
 
 input,
@@ -13,5 +13,5 @@ textarea {
 }
 
 select option {
-  color: black;
+  color: rgb(253, 225, 225);
 }
